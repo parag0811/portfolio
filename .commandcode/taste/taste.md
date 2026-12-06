@@ -1,0 +1,2 @@
+- Never start a localhost/dev server or run anything on localhost to verify work; verify with typecheck/lint/static checks instead. Confidence: 0.85
+- When restyling an existing UI section, keep the content/copy exactly as-is and change only the styling: prefers a calm, consistent look that matches the rest of the site over a noisy "vibe coded" style (mismatched accents, mixed border weights, gimmicky elements). Confidence: 0.6
